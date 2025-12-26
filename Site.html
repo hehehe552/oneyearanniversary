@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>One Year Anniversary 💖</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle at top, #1b0f2b, #000);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    .screen {
+      min-height: 100vh;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      padding: 30px;
+      text-align: center;
+      animation: fadeIn 1s ease;
+    }
+
+    .screen.active {
+      display: flex;
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      margin-bottom: 15px;
+      color: #ffb3d9;
+      text-shadow: 0 0 15px rgba(255,179,217,0.5);
+    }
+
+    p {
+      max-width: 800px;
+      font-size: 1.05rem;
+      line-height: 1.8;
+      margin-bottom: 25px;
+      animation: textFade 1.5s ease;
+    }
+
+    button {
+      padding: 14px 40px;
+      border: none;
+      border-radius: 40px;
+      background: linear-gradient(135deg, #ff5fa2, #ff85c1);
+      color: white;
+      font-size: 1rem;
+      cursor: pointer;
+      box-shadow: 0 0 25px rgba(255,95,162,0.6);
+      transition: all 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 40px rgba(255,95,162,0.9);
+    }
+
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .heart {
+      position: absolute;
+      color: #ff6fae;
+      font-size: 18px;
+      animation: float 3s linear forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes textFade {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes float {
+      from { transform: translateY(0); opacity: 1; }
+      to { transform: translateY(-100vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+  <source src="music/romantic.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hearts" id="hearts"></div>
+
+<div class="screen active">
+  <h1>Happy One Year Anniversary My Cutiepieeeee! 💖</h1>
+  <p>Here's a little present for you :)</p>
+  <button onclick="startExperience()">Start</button>
+</div>
+
+<div class="screen">
+  <h1>Here's a gift for you my loveee ummmaa&lt;3</h1>
+  <p>Babyy, ahh one year has passed by, Sametime, but a year back, when I had crush on you, from that time till now, all those converstaions, laughter, big big arguements, mood offs, while these things happened, you became someone I can’t imagine my life without. This year with you has changed me in ways I didn’t expect, and I’m honestly thankful for that.</p>
+  <button onclick="next()">Next</button>
+</div>
+
+<div class="screen">
+  <img src="photos/1.jpeg" style="max-width:90%;border-radius:20px;box-shadow:0 0 30px rgba(255,105,180,0.6);margin-bottom:25px;animation:fadeIn 1.5s ease;">
+  <button onclick="next()">Next</button>
+</div>
+
+<div class="screen">
+  <p>You’ve seen my good and also my bad side, You’ve seen my overthinking, my anger, my jealousy, possesiveness, my quiet moods, my confusion, and my happiest moments too. And still, you stayed. You cared. You tried to understand me even when I didn’t know how to explain myself. That means more to me than I ever say out loud. With you, I feel safe enough to be real, not perfect.</p>
+  <button onclick="next()">Next</button>
+</div>
+
+<div class="screen">
+  <img src="photos/2.jpeg" style="max-width:90%;border-radius:20px;box-shadow:0 0 30px rgba(255,105,180,0.6);margin-bottom:25px;animation:fadeIn 1.5s ease;">
+  <button onclick="next()">Next</button>
+</div>
+
+<div class="screen">
+  <p>We’ve had our ups and downs, and I won’t pretend everything was easy. There were moments we didn’t understand each other, moments that hurt, moments that tested us. But what matters to me is that we didn’t give up. We learned, we adjusted, and we chose to stay. That choice is what makes this one year special to me is not just love, but efforts. It’s not just the good times, but how we handled the tough times together.</p>
+  <button onclick="next()">Next</button>
+</div>
+
+<div class="screen">
+  <img src="photos/3.jpeg" style="max-width:90%;border-radius:20px;box-shadow:0 0 30px rgba(255,105,180,0.6);margin-bottom:25px;animation:fadeIn 1.5s ease;">
+  <button onclick="next()">Next</button>
+</div>
+
+<div class="screen">
+  <p>You have a way of calming my mind without even trying. Sometimes it’s your voice, sometimes it’s just knowing you’re there. You make ordinary days feel lighter, and hard days feel easy.</p>
+  <button onclick="next()">Next</button>
+</div>
+
+<div class="screen">
+  <p>I don’t know what the future holds, and I won’t make big promises just to sound nice. But I do know this, I will keep choosing you. I want to growing with you in christ and in life too</p>
+  <button onclick="next()">Next</button>
+</div>
+
+<div class="screen">
+  <p>Happy one-year anniversary, Vinati. Thank you for being with me after seeing all my flaws, for being patient with me, and for loving me the way you do. This year with you will always mean a lot to me and I hope it’s just the beginning we got more to go&lt;3</p>
+  <h1>I love you so much my cutiepieeeeee 💖💖💖</h1>
+</div>
+
+<script>
+  const music = document.getElementById('bgMusic');
+
+  function startExperience() {
+    music.volume = 0.4;
+    music.play();
+    next();
+  }
+  const screens = document.querySelectorAll('.screen');
+  let index = 0;
+
+  function next() {
+    screens[index].classList.remove('active');
+    index++;
+    if (index < screens.length) {
+      screens[index].classList.add('active');
+      spawnHearts();
+    }
+  }
+
+  function spawnHearts() {
+    const heartContainer = document.getElementById('hearts');
+    for (let i = 0; i < 10; i++) {
+      const heart = document.createElement('div');
+      heart.className = 'heart';
+      heart.innerText = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.top = '100vh';
+      heart.style.fontSize = Math.random() * 20 + 12 + 'px';
+      heartContainer.appendChild(heart);
+      setTimeout(() => heart.remove(), 3000);
+    }
+  }
+</script>
+
+</body>
+</html>
